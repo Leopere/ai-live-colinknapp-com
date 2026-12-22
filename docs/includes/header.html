@@ -33,7 +33,10 @@
         api_host: 'https://e.ai-live.colinknapp.com',
         ui_host: 'https://posthog.a250.ca',
         defaults: '2025-11-30',
-        person_profiles: 'identified_only', // or 'always' to create profiles for anonymous users as well
+        person_profiles: 'always',
+        autocapture: true,
+        capture_pageview: true,
+        capture_pageleave: true,
     })
 </script>
 <!-- End PostHog Code -->
